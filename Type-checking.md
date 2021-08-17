@@ -5,7 +5,7 @@ An enumeration representing different types of the language, mainly for comparis
 ## Functions:
 ### `is(variable, type)`
 Accepts any variable and a Types element, and returns a boolean whose value depends on wether the variable is of said type or not.
-```javascript
+```js
 let variable=5;
 
 is(variable,Types.NUMBER);
