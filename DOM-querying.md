@@ -14,7 +14,7 @@ A constant used for `SqS`' `n` destructured parameter. It's value is true and me
 ### `gEt(id)`
 A wrapper for `document.getElementId`.
 ### `SqS(selector, { n=ONLY_ONE, from=D })`
-A wrapper for querySelector and querySelectorAll. Uses some logic to use specific getElement* functions if possible. Returns an array of elements (**not** a live NodeList or HTMLCollectionOf) or a single element, depending on the specified `n`.
+A wrapper for querySelector and querySelectorAll. Stands for "SuperQuerySelector". Uses some logic to use specific getElement* functions if possible. Returns an array of elements (**not** a live NodeList or HTMLCollectionOf) or a single element, depending on the specified `n`.
 
 `n` is the ammount of results returned, just one, any number, or every element. For the order, see [Mozilla's documentation](https://developer.mozilla.org/en-US/docs/Web/API/Document/querySelector).
 
