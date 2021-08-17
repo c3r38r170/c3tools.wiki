@@ -1,5 +1,7 @@
 [[Home]]
+
 [[Installation]]
+
 Sections:
 - [[Type checking]]
 - [[DOM querying]]
