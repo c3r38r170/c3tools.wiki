@@ -56,7 +56,7 @@ This is an object that holds the attributes of the element to be created.
 It should contain the values as if they were set from JS (`disabled:true`, `onclick:function(e){ /*...*/ }`).
 
 There are, however, some shorthands or custom properties:
-- 
+- children:
 ## Functions
 ### `createElement(element, options, onlyChild)`
 This one is the core of this section. Turns an element representation, its options (optional) and an another element representation (very optional) into an actual element.
