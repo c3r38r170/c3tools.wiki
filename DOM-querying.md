@@ -20,12 +20,12 @@ A wrapper for querySelector and querySelectorAll. Stands for "SuperQuerySelector
 
 `from` is the element whose subtree will be searched. It is ignored if the selector is just an id one or a name property selector (`[name="name"]`).
 ```js
-SqS('.class');
-// Every element with the class "class" as a live NodeList.
-SqS('.other-class',{n:ONLY_ONE});
+SqS('.other-class');
 // The first element with the class "other-class" in the element tree.
+SqS('.class',{n:ALL});
+// Every element with the class "class" as a live NodeList.
 SqS('button',{n:ALL,from:formElement});
 // All the button elements in the passed form.
 SqS('.to-do-item span',{n:5});
-// The first 5 span elements that are inside an element of class "to-do-item". Will return less if there are less than 5.
+// The first 5 span elements that are descendants of an element of class "to-do-item". Will return less if there are less than 5.
 ```
