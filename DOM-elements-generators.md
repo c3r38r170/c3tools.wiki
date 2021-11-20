@@ -57,7 +57,7 @@ It should contain the values as if they were set from JS (`disabled:true`, `oncl
 
 There are, however, some shorthands or custom properties:
 - children: An array of element representations. It's important it is an array, for example `['SPAN',{innerText:'A span.'}]` wouldn't work, you'd have to wrap that in square brackets like `[['SPAN',{innerText:'A span.'}]]`. If you just want to add a single child, use the 2nd or 3rd index of the array (`['DIV','SPAN']` or `['DIV',{class:'cool-div'},'SPAN']`, respectively).
-- finalFun: A function that will be executed on the element once it's created.
+- finalFun: A function that will be executed on the element once it's created. If it's not an arrow function, it will have the newly created object as the context.
 - on[event]: For the events (and also the finalFun) you can pass either a function or a string containing the name of a global function.
 - class: A single class name.
 - classList: An array of class names. Both class and classList work independently.
@@ -90,7 +90,7 @@ addElement(SqS('nav')
   ,['A',{href:'/musica', innerText:'Música'}]
 );
 /*
-This would grab the first nav element and append to ir 3 anchors, as show below:
+This would grab the first nav element and append to it 3 anchors, as show below:
 <nav>
   <a href="/inicio">Inicio</a>
   <a href="/personal">Personal</a>
@@ -98,4 +98,4 @@ This would grab the first nav element and append to ir 3 anchors, as show below:
 </nav>
 */
 ```
-This function ignores if the parent element has children already, it appends them and the end.
+This function ignores if the parent element has children already, it appends the new ones and the end.
