@@ -45,7 +45,8 @@ So we have something here. The main div is split in the name and the options and
 
 </details>
 
-Logical module: `DOMGenerators`
+## Logical module
+`DOMGenerators`
 
 ## Some definitions:
 ### Element representation
