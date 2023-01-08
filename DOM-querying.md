@@ -1,10 +1,4 @@
 ## Variables:
-### `W`
-A shortcut constant for the `window` object.
-### `D`
-A shortcut constant for the `window.document` object.
-### `B`
-A shortcut constant for the `window.document.body` object. It is set at the DOMContentLoaded event firing, so it's actually a var but treat it as a constant please.
 ### `ONLY_ONE`
 A constant used for `SqS`' `n` destructured parameter. It's value is false and means to return the first match.
 ### `ALL`
