@@ -8,3 +8,5 @@ Sections:
 - [[Fetching]]
 
 Exposed internal stuff:
+- [[Shortcut variables]]
+- [[Type checking]]
