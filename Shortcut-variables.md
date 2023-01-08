@@ -1,7 +1,8 @@
+They come pretty handy every so often.
+
 ## Logical module
 `Shortcuts`
 
-They come pretty handy every so often.
 ## Variables:
 ### `W`
 A shortcut constant for the `window` object.
