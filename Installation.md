@@ -19,7 +19,7 @@ The minified version is recommended for production.
 Include the following tag in your markup:
 
 ```html
-<script src="https://unpkg.com/@c3r38r170/c3tools"></script>
+<script src="https://unpkg.com/@c3r38r170/c3tools" type="module"></script>
 ```
 
 You can (and should) specify a version in the URL: `https://unpkg.com/@c3r38r170/c3tools@1.2.0`
