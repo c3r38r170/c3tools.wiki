@@ -1,5 +1,7 @@
 [[Home]]
 
+[[Usage]]
+
 [[Installation]]
 
 Sections:
