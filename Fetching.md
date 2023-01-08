@@ -15,7 +15,7 @@ superFetch(url,data).then(res=>res.text());
 
 `data` may be a regular object, a FormData object, or a string or other simple value. The Content-Type of the request depends on the data type of `data`, it'll be either application/json, application/x-www-form-urlencoded or text/plain.
 
-Using PHP, the application/json option allows to send lighter requests and catch the contents with `php://input`. If you have a JSON object and wnat to send an application/x-www-form-urlencoded request, use [`JSONAsFormData`](#jsonasformdataobj).
+Using PHP, the application/json option allows to send lighter requests and catch the contents with `php://input`. If you have a JSON object and want to send an application/x-www-form-urlencoded request, use [`JSONAsFormData`](#jsonasformdataobj).
 
 `method` is the HTTP verb to use and 
 
