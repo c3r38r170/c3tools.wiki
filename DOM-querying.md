@@ -1,4 +1,5 @@
-Logical module: `DOMQuerying`
+## Logical module
+`DOMQuerying`
 
 ## Variables:
 ### `ONLY_ONE`
