@@ -3,7 +3,8 @@
 [[Installation]]
 
 Sections:
-- [[Type checking]]
 - [[DOM querying]]
+- [[Shortcuts]]
+- [[Type checking]]
 - [[DOM elements generators]]
 - [[Fetching]]
