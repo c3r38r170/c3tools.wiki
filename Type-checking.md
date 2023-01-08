@@ -1,3 +1,6 @@
+## Logical module
+`TypeChecking`
+
 ## Variables:
 ### Types
 An enumeration representing different types of the language, mainly for comparison and use in the `is` and `whatIs` functions.
