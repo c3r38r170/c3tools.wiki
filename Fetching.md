@@ -1,3 +1,6 @@
+## Logical module
+`Fetching`
+
 ## Functions
 
 ### `superFetch(url, data, { method='GET' , format , credentials='include' }={})`
