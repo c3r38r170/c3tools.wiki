@@ -1,3 +1,6 @@
+## Logical module
+`Shortcuts`
+
 They come pretty handy every so often.
 ## Variables:
 ### `W`
