@@ -1,8 +1,8 @@
 [[Home]]
 
-[[Usage]]
-
 [[Installation]]
+
+[[Usage]]
 
 Sections:
 - [[DOM querying]]
