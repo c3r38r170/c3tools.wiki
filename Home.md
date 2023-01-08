@@ -8,6 +8,7 @@ This library is split in the next sections:
 - [[DOM querying]]
 - [[DOM elements generators]]
 - [[Fetching]]
+
 There's also the next sections that are internal use stuff but is available because they may be of external use:
 - [[Shortcut variables]]
 - [[Type checking]]
