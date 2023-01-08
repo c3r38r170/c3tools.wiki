@@ -5,7 +5,8 @@ To try the code in this wiki, and to play with the library in general, I recomme
 [[Installation]]
 
 This library is split in the next sections:
-- [[Type checking]] (This is just an internal section, not really useful / fun.)
 - [[DOM querying]]
+- [[Shortcut variables]]
+- [[Type checking]] (This is just an internal section, not really useful / fun.)
 - [[DOM elements generators]]
 - [[Fetching]]
