@@ -69,6 +69,9 @@ There are, however, some shorthands or custom properties:
 - `classList`: An array of class names. Both class and classList work independently.
 - `dataset`: An object that will be maped to the element's dataset DOMStringMap.
 - `style`: Another object that will be maped to the element. You kinda can say this is CSS in JS, depends on your use case.
+
+If you use `innerHTML`, and it has a `script` element, it won't be executed. Yet.
+
 ## Functions
 ### `createElement(element, options, onlyChild)`
 This one is the core of this section. Turns an element representation, its options (optional) and an another element representation (very optional) into an actual element.
