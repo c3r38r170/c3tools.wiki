@@ -49,7 +49,7 @@ So we have something here. The main div is split in the name and the options and
 ### Element representation
 - A string containing the tag name. Example: `'DIV'`
 - An array, containing the `createElement` parameters in order. (Or that is, as if they were passed to `createElement`.) Example: `['DIV', {class:'container'}]`
-- An actual existing element. Example: Idk, the return of [SqS](DOM-querying#sqsselector--nonly_one-fromd-) or something.
+- An actual existing element. Example: Idk, the return of [gEt](DOM-querying#getid) or something.
 ### Element representation properties
 This is an object that holds the attributes of the element to be created.
 
