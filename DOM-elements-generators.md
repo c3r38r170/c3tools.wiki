@@ -56,13 +56,16 @@ This is an object that holds the attributes of the element to be created.
 It should contain the values as if they were set from JS (`disabled:true`, `onclick:function(e){ /*...*/ }`, `colSpan:5`).
 
 There are, however, some shorthands or custom properties:
-- children: An array of element representations. It's important it is an array, for example `['SPAN',{innerText:'A span.'}]` wouldn't work, you'd have to wrap that in square brackets like `[['SPAN',{innerText:'A span.'}]]`. If you just want to add a single child, use the 2nd or 3rd index of the array (`['DIV','SPAN']` or `['DIV',{class:'cool-div'},'SPAN']`, respectively).
-- finalFun: A function that will be executed on the element once it's created. If it's not an arrow function, it will have the newly created object as the context.
-- on[event]: For the events (and also the finalFun) you can pass either a function or a string containing the name of a global function.
-- class: A single class name.
-- classList: An array of class names. Both class and classList work independently.
-- dataset: An object that will be maped to the element's dataset DOMStringMap.
-- style: Another object that will be maped to the element. You kinda can say this is CSS in JS, depends on your use case.
+- `children`: An array of element representations. It's important it is an array, for example `['SPAN',{innerText:'A span.'}]` wouldn't work, you'd have to wrap that in square brackets like `[['SPAN',{innerText:'A span.'}]]`. If you just want to add a single child, use the 2nd or 3rd index of the array (`['DIV','SPAN']` or `['DIV',{class:'cool-div'},'SPAN']`, respectively).
+- `finalFun`: A function that will be executed on the element once it's created. If it's not an arrow function, it will have the newly created element as the context (*this*).
+- **on[event]**: For the events (and also `finalFun`) you can pass either:
+  - a function, arrow or not.
+  - a string containing the name of a global function. It then goes something like, for example, `newElem.onclick=window[value]`.
+  - a string containing the body of the function. It will be create, because why not.
+- `class`: A single class name.
+- `classList`: An array of class names. Both class and classList work independently.
+- `dataset`: An object that will be maped to the element's dataset DOMStringMap.
+- `style`: Another object that will be maped to the element. You kinda can say this is CSS in JS, depends on your use case.
 ## Functions
 ### `createElement(element, options, onlyChild)`
 This one is the core of this section. Turns an element representation, its options (optional) and an another element representation (very optional) into an actual element.
