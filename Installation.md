@@ -4,6 +4,7 @@ You have 2 options, either use the library as an **inline script** or an **ES6 m
 
 <details>
 <summary><h2>ES6 module (cool way)</h2></summary>
+Use the .m.js file.
 
 Remember this can only be done inside a JS module file.
 ```javascript
