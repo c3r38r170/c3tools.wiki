@@ -4,7 +4,7 @@
 
 Sections:
 - [[DOM querying]]
-- [[Shortcuts]]
+- [[Shortcut variables]]
 - [[Type checking]]
 - [[DOM elements generators]]
 - [[Fetching]]
