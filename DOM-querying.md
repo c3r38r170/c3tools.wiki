@@ -1,3 +1,5 @@
+Logical module: `DOMQuerying`
+
 ## Variables:
 ### `ONLY_ONE`
 A constant used for `SqS`' `n` destructured parameter. It's value is false and means to return the first match.
